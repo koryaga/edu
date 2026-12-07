@@ -1,3 +1,3 @@
-# Учебные материалы
+# Teaching Materials
 
-Презентации к лекциям курса [«Основы операционных систем»](OS_Basics/), который я разработал и преподавал в Высшей школе экономики (ВШЭ).
+Lecture slides for [Operating Systems Fundamentals](OS_Basics/), a course I developed and taught at HSE University.
